@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "bulbasaur",
+    "type": "planta",
+    "image": "./bulbasaur.png"
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "type": "fuego",
+    "image": "./charmander.png"
+  },
+  {
+    "id": 6,
+    "name": "charizard",
+    "type": "fuego",
+    "image": "./charizard.png"
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "type": "agua",
+    "image": "./squirtle.png"
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "type": "electrico",
+    "image": "./pikachu.png"
+  },
+  {
+    "id": 39,
+    "name": "jigglypuff",
+    "type": "hada",
+    "image": "./jigglypuff.jfif"
+  },
+  {
+    "id": 52,
+    "name": "meowth",
+    "type": "normal",
+    "image": "./meowth.jfif"
+  },
+  {
+    "id": 65,
+    "name": "alakazam",
+    "type": "psiquico",
+    "image": "./alakazam.jfif"
+  },
+  {
+    "id": 94,
+    "name": "gengar",
+    "type": "fantasma",
+    "image": "./gengar.png"
+  },
+  {
+    "id": 133,
+    "name": "eevee",
+    "type": "normal",
+    "image": "./eevee.png"
+  },
+  {
+    "id": 143,
+    "name": "snorlax",
+    "type": "normal",
+    "image": "./snorlax.png"
+  },
+  {
+    "id": 149,
+    "name": "dragonite",
+    "type": "dragon",
+    "image": "./dragonite.png"
+  },
+  {
+    "id": 150,
+    "name": "mewtwo",
+    "type": "psiquico",
+    "image": "./mewtwo.png"
+  },
+  {
+    "id": 248,
+    "name": "tyranitar",
+    "type": "roca",
+    "image": "./tyranitar.png"
+  },
+  {
+    "id": 448,
+    "name": "lucario",
+    "type": "lucha",
+    "image": "./lucario.png"
+  }
+]
